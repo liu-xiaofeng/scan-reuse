@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the article.
+type: software
+title: scan-reuse
+version: 0.1.0
+license: MIT
+repository-code: https://github.com/liu-xiaofeng/scan-reuse
+authors:
+  - {given-names: Site, family-names: Li}
+  - {given-names: Xiaobing, family-names: Yu}
+  - {given-names: Yiheng, family-names: Zhong}
+  - {given-names: Jianyi, family-names: Hao}
+  - {given-names: Fangzheng, family-names: Zhang}
+  - {given-names: Yongsong, family-names: Huang}
+  - {given-names: Georges, family-names: El Fakhri}
+  - {given-names: Xiaofeng, family-names: Liu}
+preferred-citation:
+  type: unpublished
+  title: Scan reuse changes the evaluation of machine learning forecasts in longitudinal brain PET
+  year: 2026
+  notes: Manuscript
+  authors:
+    - {given-names: Site, family-names: Li}
+    - {given-names: Xiaobing, family-names: Yu}
+    - {given-names: Yiheng, family-names: Zhong}
+    - {given-names: Jianyi, family-names: Hao}
+    - {given-names: Fangzheng, family-names: Zhang}
+    - {given-names: Yongsong, family-names: Huang}
+    - {given-names: Georges, family-names: El Fakhri}
+    - {given-names: Xiaofeng, family-names: Liu}

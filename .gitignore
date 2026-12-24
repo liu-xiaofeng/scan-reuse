@@ -1,0 +1,15 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Images and participant-level tables never belong in this repository
+*.nii
+*.nii.gz
+*.mgz
+*.dcm
+*.npz
+*.npy
+*.csv
