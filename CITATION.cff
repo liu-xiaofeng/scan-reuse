@@ -8,8 +8,8 @@ repository-code: https://github.com/liu-xiaofeng/scan-reuse
 authors:
   - {given-names: Site, family-names: Li}
   - {given-names: Xiaobing, family-names: Yu}
+  - {given-names: Ian, family-names: Zhang}
   - {given-names: Yiheng, family-names: Zhong}
-  - {given-names: Jianyi, family-names: Hao}
   - {given-names: Fangzheng, family-names: Zhang}
   - {given-names: Yongsong, family-names: Huang}
   - {given-names: Georges, family-names: El Fakhri}
@@ -22,8 +22,8 @@ preferred-citation:
   authors:
     - {given-names: Site, family-names: Li}
     - {given-names: Xiaobing, family-names: Yu}
+    - {given-names: Ian, family-names: Zhang}
     - {given-names: Yiheng, family-names: Zhong}
-    - {given-names: Jianyi, family-names: Hao}
     - {given-names: Fangzheng, family-names: Zhang}
     - {given-names: Yongsong, family-names: Huang}
     - {given-names: Georges, family-names: El Fakhri}

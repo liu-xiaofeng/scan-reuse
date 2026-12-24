@@ -12,8 +12,8 @@ requires-python = ">=3.10"
 authors = [
     { name = "Site Li" },
     { name = "Xiaobing Yu" },
+    { name = "Ian Zhang" },
     { name = "Yiheng Zhong" },
-    { name = "Jianyi Hao" },
     { name = "Fangzheng Zhang" },
     { name = "Yongsong Huang" },
     { name = "Georges El Fakhri" },

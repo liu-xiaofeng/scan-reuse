@@ -96,7 +96,7 @@ The repository holds no data of participants. The values behind the figures and 
 
 ## Citation
 
-Li S, Yu X, Zhong Y, Hao J, Zhang F, Huang Y, El Fakhri G, Liu X. Scan reuse changes the evaluation of machine learning forecasts in longitudinal brain PET. Manuscript, 2026.
+Li S, Yu X, Zhang I, Zhong Y, Zhang F, Huang Y, El Fakhri G, Liu X. Scan reuse changes the evaluation of machine learning forecasts in longitudinal brain PET. Manuscript, 2026.
 
 ## License
 
